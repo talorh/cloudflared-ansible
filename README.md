@@ -1,6 +1,6 @@
 # cloudflared with Ansible
 
-[![CI](https://github.com/talorh/cloudflared_ansible/actions/workflows/ci.yml/badge.svg)](https://github.com/talorh/cloudflared_ansible/actions/workflows/ci.yml)
+[![CI](https://github.com/talorh/cloudflared-ansible/actions/workflows/ci.yml/badge.svg)](https://github.com/talorh/cloudflared-ansible/actions/workflows/ci.yml)
 ![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)
 
 Install cloudflared and run any number of Cloudflare Tunnels on Linux and Windows hosts, from

@@ -6,7 +6,7 @@ Automation Platform (AAP) project. This file lives inside the role so it
 travels with any copy.
 
 If you are changing the role in its own repository
-(<https://github.com/talorh/cloudflared_ansible>), follow the root `AGENTS.md`
+(<https://github.com/talorh/cloudflared-ansible>), follow the root `AGENTS.md`
 there instead. Humans should read the repository's `README.md`.
 
 ## Secrets come first
@@ -86,7 +86,7 @@ The role sits in `roles/cloudflared/` of its repository, not at the root, so
 | Approach | How |
 | --- | --- |
 | Vendor a copy | Copy `roles/cloudflared/` into the host project's roles directory. Record the upstream commit SHA (see [Record the integration](#record-the-integration)) |
-| Git submodule | `git submodule add https://github.com/talorh/cloudflared_ansible vendor/cloudflared_ansible`, then add `vendor/cloudflared_ansible/roles` to `roles_path` in the host's `ansible.cfg` |
+| Git submodule | `git submodule add https://github.com/talorh/cloudflared-ansible vendor/cloudflared-ansible`, then add `vendor/cloudflared-ansible/roles` to `roles_path` in the host's `ansible.cfg` |
 
 Pin to a commit SHA, never a moving branch. Keep the directory name
 `cloudflared` so the role name matches this file, the README and
